@@ -1,0 +1,34 @@
+<!--アンドロイドアプリで使う部品データをまとめて入れておくためのタブ-->
+<resources>
+<!--stringタグ　文字列データの定義-->
+<!--nameで文字列につけた名前（呼び出し時に使用）-->
+<!--stringタグの中身：実際に表示される文字列-->
+    <string name="app_name">画面部品サンプル</string>
+    <string name="tv_msg">お名前を入力してください。</string>
+    <string name="bt_save">保存</string>
+    <string name="cb_drink">ドリンク</string>
+    <string name="cb_food">フード</string>
+    <string name="rb_male">男</string>
+    <string name="rb_female">女</string>
+    <string-array name="sp_curryList">
+        <item>ドライカレー</item>
+        <item>カツカレー</item>
+        <item>ビーフカレー</item>
+        <item>チキンカレー</item>
+        <item>シーフードカレー</item>
+        <item>キーマカレー</item>
+        <item>グリーンカレー</item>
+    </string-array>
+    <string-array name="lv_cocktailList">
+        <item>ホワイトレディ</item>
+        <item>バラライカ</item>
+        <item>XYZ</item>
+        <item>マンハッタン</item>
+        <item>ミシシッピミュール</item>
+        <item>ブルーハワイ</item>
+        <item>マイタイ</item>
+        <item>マティーニ</item>
+        <item>ブルームーン</item>
+        <item>モヒート</item>
+    </string-array>
+</resources>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--使用するsmlの定義、バージョン1.0、文字コードUTF-8-->
+<!--画面上に部品を並べるためのタグ-->
+    <!--xmlns：XML名前空間（タグ重複でも識別可-->
+    <!--android：androidという名前空間を使う（下のコードを使えるようにする-->
+    <!--http...android名前空間の定義元-->
+    <!--layout_width：LinerLayoutについていれば画面の幅を意味する-->
+    <!--layout_height                       画面の高さ-->
+    <!--match_parent：                       親（スマホ画面）と同じ幅-->
+<!--background：背景-->
+    <!--＃A1A～　：背景色（RGB,16進数-->
+<!--orientation：部品配置の配置の向き-->
+    <!--vertical：水平方向-->
+<!--id：部品のIDの定義-->
+    <!--@+id/main：mainというID-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#A1A9BA"
+    android:orientation="vertical">
+
+    <!--TextView：文字表示の部品-->
+    <!--wrap_content：中身の大きさに合わせてサイズを決める-->
+    <!--layout_marginBotton：部品の下側に作る外側の余白-->
+    <!--layout_marginTop：部品の上側に作る外側の余白-->
+    <!--○○dp：解像度に依存しないピクセル-->
+    <!--text：素の部品に表示する文字-->
+    <!--    @string/tv_msg：string.xmlのtv_msgの文字列を参照する-->
+    <!--textSixe：テキストサイズ-->
+    <!--    ○○sp：解像度に依存しないピクセル-->
+    <TextView
+        android:id="@+id/tvLabelInput"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp"
+        android:background="#ffffff"
+        android:text="@string/tv_msg"
+        android:textSize="24sp" />
+    <EditText
+        android:id="@+id/etInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="24dp"
+        android:background="#ffffff"
+        android:inputType="text" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#df7401"
+        android:orientation="horizontal">
+        <CheckBox
+            android:id="@+id/cbDrink"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="24dp"
+            android:background="#ffffff"
+            android:text="@string/cb_drink" />
+        <CheckBox
+            android:id="@+id/cbFood"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="24dp"
+            android:background="#ffffff"
+            android:text="@string/cb_food" />
+    </LinearLayout>
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:layout_marginTop="8dp"
+        android:background="#df7401"
+        android:orientation="horizontal"
+        android:paddingBottom="8dp"
+        android:paddingTop="8dp">
+        <RadioButton
+            android:id="@+id/rbMale"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="24dp"
+            android:background="#ffffff"
+            android:text="@string/rb_male"/>
+        <RadioButton
+            android:id="@+id/rbFemale"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="24dp"
+            android:background="#ffffff"
+            android:text="@string/rb_female"/>
+    </RadioGroup>
+    <Spinner
+        android:id="@+id/spCurryList"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:entries="@array/sp_curryList"
+        android:paddingBottom="8dp"
+        android:paddingTop="8dp" />
+
+
+    <Button
+        android:id="@+id/bt_save"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/bt_save" />
+    <ListView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/white"
+        android:entries="@array/lv_cocktailList"/>
+
+</LinearLayout>
+
+<!--LinerLayoutを入れ子にすることで外側とは別に内側で設定できる。-->
+<!--外側は縦方向、内側は横方向に接地する-->
+<!--android:inputType="text"/> "number"だったら数字を入力できる-->
+<!--RadioGroup内にRadioBottonを実装→ラジオボタンの作成-->
+<!--@color/white 色名での指定-->
+<!--entries="@array/配列名　←配列の指定"　プルダウンリストの指定-->
+<!--layout_weight 割り当てる比率-->
+<!--android:layout_height="0dp"
+    android:layout_weight="1"
+    によって余白をすべて使ったリストを作れる。-->

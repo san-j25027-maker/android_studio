@@ -1,0 +1,24 @@
+
+# Gradle files
+.gradle/
+build/
+*.apk
+*.ap_
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.class
+*.jar
+*.aar
+
+# Generated files
+*.proto.go
+*.pb.go

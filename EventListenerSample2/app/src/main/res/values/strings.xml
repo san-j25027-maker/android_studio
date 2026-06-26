@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">リスト選択サンプル</string>
+    <string name="dialog_title">注文確認</string>
+    <string name="dialog_msg">選択された定食を注文します。よろしいですか。</string>
+    <string name="dialog_ok_toast">ご注文ありがとうございました。</string>
+    <string name="dialog_ng_toast">ご注文キャンセルしました。</string>
+    <string name="dialog_nu_toast">自分で解決しなさい。</string>
+    <string name="dialog_btn_ok">注文</string>
+    <string name="dialog_btn_ng">キャンセル</string>
+    <string name="dialog_btn_nu">問い合わせ</string>
+
+    <string-array name="menu_list">
+        <item>生焼け大版唐揚げ定食</item>
+        <item>ハンバーグ定食</item>
+        <item>生姜焼き定食</item>
+        <item>ステーキ定食</item>
+        <item>野菜炒め定食</item>
+        <item>とんかつ定食</item>
+        <item>メンチカツ定食</item>
+        <item>チキンカツ定食</item>
+        <item>コロッケ定食</item>
+        <item>回鍋肉定食定食</item>
+        <item>麻婆豆腐定食</item>
+        <item>青椒肉絲定食</item>
+        <item>八宝菜定食</item>
+        <item>酢豚定食</item>
+        <item>豚の角煮定食</item>
+        <item>焼き鳥定食</item>
+        <item>焼き魚定食</item>
+        <item>焼肉定食</item>
+    </string-array>
+</resources>
